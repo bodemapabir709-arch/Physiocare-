@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-marquee: marquee 20s linear infinite;
+  --animate-pulse: pulse 1.5s ease-in-out infinite;
+  --animate-wiggle: wiggle 1s ease-in-out infinite;
+  --animate-lub-dub: pulse-heart 1.2s ease-in-out infinite;
+
+  @keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(-5deg); }
+    50% { transform: rotate(5deg); }
+  }
+  @keyframes pulse-heart {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.15); opacity: 0.8; }
+  }
+
+  --color-green-700: #0d5c3d;
+  --color-green-800: #09412c;
+  --color-red-600: #e63946;
+  --color-slate-900: #1e293b;
+  --color-slate-50: #f8f9fa;
+  --color-slate-100: #f3f4f6;
+}
